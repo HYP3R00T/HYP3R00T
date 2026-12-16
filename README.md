@@ -40,4 +40,3 @@ My focus is on automation, developer productivity, internal tooling, and cloud i
 - [Set Up Dev Workflow on Windows](https://www.youtube.com/watch?v=CwBVM5h-thU)
 - [Unlock Lightning-Fast Searches in Kubernetes Docs! | Efficiency Unlocked](https://www.youtube.com/watch?v=vKvItF9I9Qw)
 - [Omnishare - Introduction &amp; Setup (Part 1) | Practical Projects](https://www.youtube.com/watch?v=Qe6tOWsu4o4)
-
