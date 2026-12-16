@@ -7,7 +7,7 @@ def merge_blocks(blocks: list) -> str:
 
 def write_readme(content: str, output_path: str) -> None:
     """
-    Write the merged content to the README file.
+    Write the merged content to the README file, ending with exactly one newline.
     """
     with open(output_path, "w") as file:
-        file.write(content)
+        file.write(content.rstrip("\n") + "\n")
